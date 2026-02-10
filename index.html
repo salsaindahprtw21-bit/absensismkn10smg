@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Absensi SMKN 10 Semarang</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <img src="logo-smkn10.png" alt="Logo SMKN 10 Semarang">
+    <h1>Sistem Absensi SMKN 10 Semarang</h1>
+    <p id="datetime"></p>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+    <button onclick="showSiswa()">Mode Siswa</button>
+    <button onclick="showLoginGuru()">Mode Guru</button>
+</nav>
+
+<!-- MODE SISWA -->
+<section id="siswa" class="card">
+    <h2>🧑‍🎓 Absensi Siswa</h2>
+
+    <form id="formAbsensi">
+        <input type="text" id="nama" placeholder="Nama Siswa">
+        <input type="text" id="kelas" placeholder="Kelas">
+        <input type="text" id="jurusan" placeholder="Jurusan">
+        <input type="date" id="tanggal">
+        <select id="status">
+            <option value="">-- Status Kehadiran --</option>
+            <option>Hadir</option>
+            <option>Izin</option>
+            <option>Sakit</option>
+            <option>Alpha</option>
+        </select>
+        <button type="submit">Kirim Absensi</button>
+    </form>
+
+    <p id="notif"></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nama</th>
+                <th>Kelas</th>
+                <th>Jurusan</th>
+                <th>Tanggal</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="tabelSiswa"></tbody>
+    </table>
+</section>
+
+<!-- LOGIN GURU -->
+<section id="loginGuru" class="card hidden">
+    <img src="logo-smkn10.png" class="logo">
+    <h2>👨‍🏫 Login Guru</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="loginGuru()">Login</button>
+</section>
+
+<!-- DASHBOARD GURU -->
+<section id="guru" class="card hidden guru-mode">
+    <img src="logo-smkn10.png" class="logo">
+    <h2>📋 Dashboard Guru</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nama</th>
+                <th>Kelas</th>
+                <th>Jurusan</th>
+                <th>Tanggal</th>
+                <th>Status</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody id="tabelGuru"></tbody>
+    </table>
+
+    <div class="btn-group">
+        <button onclick="resetData()">Reset Absensi</button>
+        <button onclick="showSiswa()">Kembali ke Mode Siswa</button>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    Sistem Absensi SMKN 10 Semarang
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

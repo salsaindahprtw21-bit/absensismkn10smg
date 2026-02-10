@@ -1,0 +1,108 @@
+* {
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f4f6f9;
+}
+
+/* HEADER */
+header {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    width: 70px;
+}
+
+/* NAVBAR */
+nav {
+    background: #e3e3e3;
+    text-align: center;
+    padding: 10px;
+}
+
+nav button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    background: #0d47a1;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background: #1565c0;
+    transform: scale(1.05);
+}
+
+/* CARD */
+.card {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* FORM */
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+/* GURU MODE */
+.guru-mode {
+    background: #f1f1f1;
+}
+
+.logo {
+    width: 80px;
+    display: block;
+    margin: auto;
+}
+
+/* BUTTON GROUP */
+.btn-group button {
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* HIDDEN */
+.hidden {
+    display: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    table {
+        font-size: 12px;
+    }
+}
